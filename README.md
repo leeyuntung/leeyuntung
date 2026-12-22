@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Yun-Tung 👋
 
-<!--
-**leeyuntung/leeyuntung** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Science student at NTU Singapore, building AI agents that check their own work.**
 
-Here are some ideas to get you started:
+Joining AUMOVIO as an Embedded AI Engineer Intern in Jan 2027. Looking for an **AI Engineer / AI Agent internship for summer 2027**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 What I've been building
+
+- **ReviveHisVis:** five AI agents that rebuild old charts as interactive ones and verify the result (first-author paper under review)
+- **[Hybrid search engine](https://github.com/BrandonJang/SC4021--Group-13-Assignment):** AI-powered search over 19,000 YouTube comments; I built the embeddings and ranking
+- **Archimedes:** leading computer vision for NTU's autonomous vehicles team
+
+### 🛠️ Tools I use
+
+Python · TypeScript · OpenAI & Gemini APIs · PyTorch · Next.js · Docker
+
+### 📫 Reach me
+
+[Portfolio](https://leeyuntung.vercel.app) · [LinkedIn](https://www.linkedin.com/in/yuntunglee/) · [yuntunglee7@gmail.com](mailto:yuntunglee7@gmail.com)
